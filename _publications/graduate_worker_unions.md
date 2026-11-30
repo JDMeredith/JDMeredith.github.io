@@ -5,7 +5,7 @@ category: working_papers
 permalink: /publication/2026-grad-worker-unions
 excerpt: ''
 date: 2026-11-01
-venue:
+venue: ''
 paperurl: 
 citation:
 ---
